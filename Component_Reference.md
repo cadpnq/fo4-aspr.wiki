@@ -1,4 +1,4 @@
-The following is a list of components in ASP. Entries that are not links indicate planned features that are not currently implemented.
+The following is a list of components in ASP. Entries that are not links indicate planned features that are not currently implemented or being worked on.
 
 * Logic Gates
   * AND
@@ -21,7 +21,12 @@ The following is a list of components in ASP. Entries that are not links indicat
   * Delay on Make Relay
   * Delay on Break Relay
 * Sensors
+  * Door Sensor
+  * Weather Sensor
 * Controllers
+  * Door Locker
+  * Door Controller
+  * Siren Controller
 * Multibit
   * Splitter
   * Combiner
@@ -29,6 +34,7 @@ The following is a list of components in ASP. Entries that are not links indicat
   * Multibit Logic Gates
   * Bit Tap
   * Bit Fiddler
+  * Controlled Buffer
   * Multibit Math
     * Adder
     * Subtractor
